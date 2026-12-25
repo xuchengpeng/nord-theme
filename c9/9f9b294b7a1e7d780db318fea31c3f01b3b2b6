@@ -1,0 +1,28 @@
+.gitignore
+  h_76dde7977e1f21 1
+README.md
+  s_f7899bef8ab5c8::t_5fae8ceea93375 1-43
+nord-theme.el
+  s_f7899bef8ab5c8::t_7903fe2759dc43 1-363
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "10.90.1",
+  "base_commit_sha": "c99f9b294b7a1e7d780db318fea31c3f01b3b2b6",
+  "prompts": {},
+  "humans": {
+    "h_76dde7977e1f21": {
+      "author": "xuchengpeng <chuckxcp@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_f7899bef8ab5c8": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d5556ba6effea9XQu36Jkh7AOV",
+        "model": "DeepSeek-V4.1-Flash"
+      },
+      "human_author": "xuchengpeng <chuckxcp@qq.com>"
+    }
+  }
+}

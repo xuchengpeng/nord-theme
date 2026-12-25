@@ -44,6 +44,7 @@
   '((bg-main nord0) ; nord0 background
     (fg-main nord6) ; nord6 plain text and brackets
     (bg-dim nord1) ; nord1 panels, popups, status bars
+    (bg-alt nord2) ; nord2 brighter alternate background
     (fg-dim nord5) ; nord5 subtle UI text
     (fg-alt nord4) ; nord4 variables, constants, attributes, fields
     (bg-active nord2) ; nord2 active line and selection
@@ -137,19 +138,19 @@
     (fg-region unspecified)
     (bg-diff-context nord0)
 
-    (bg-tab-bar nord1)
-    (bg-tab-current nord2)
-    (bg-tab-other nord1)
+    (bg-tab-bar bg-alt)
+    (bg-tab-current bg-main)
+    (bg-tab-other bg-dim)
 
     (fg-link-symbolic nord7)
     (underline-link nord8)
     (underline-link-visited nord9)
     (underline-link-symbolic nord7)
 
-    (bg-mode-line-active nord1)
-    (fg-mode-line-active nord6)
-    (bg-mode-line-inactive nord0)
-    (fg-mode-line-inactive nord5)
+    (bg-mode-line-active bg-alt)
+    (fg-mode-line-active fg-main)
+    (bg-mode-line-inactive bg-main)
+    (fg-mode-line-inactive fg-dim)
     (border-mode-line-active nord1)
     (border-mode-line-inactive nord0)
 

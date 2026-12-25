@@ -133,7 +133,7 @@
   "Nord palette entries.")
 
 (defconst nord-palette-mappings
-  '((fringe bg-main)
+  '((fringe unspecified)
     (fg-region unspecified)
     (bg-diff-context nord0)
 

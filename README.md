@@ -10,7 +10,7 @@ Load the theme in your configuration:
 
 ```elisp
 (use-package nord-theme
-  :load-path "/path/to/nord-theme/"
+  :vc (:url "https://github.com/xuchengpeng/nord-theme")
   :config
   (modus-themes-load-theme 'nord))
 ```

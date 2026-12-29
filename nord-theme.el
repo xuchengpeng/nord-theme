@@ -10,6 +10,7 @@
 ;;; Code:
 
 (require 'cl-lib)
+(require 'subr-x)
 (require 'modus-themes)
 
 (defgroup nord-theme nil
@@ -140,7 +141,7 @@
 
     (bg-tab-bar bg-alt)
     (bg-tab-current bg-main)
-    (bg-tab-other bg-dim)
+    (bg-tab-other bg-inactive)
 
     (fg-link-symbolic nord7)
     (underline-link nord8)

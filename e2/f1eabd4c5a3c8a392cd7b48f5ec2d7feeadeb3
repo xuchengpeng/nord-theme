@@ -1,0 +1,20 @@
+nord-theme.el
+  s_f7899bef8ab5c8::t_ca948fce943fee 13
+  s_f7899bef8ab5c8::t_77a89be774158a 144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "11.20.1",
+  "base_commit_sha": "e2f1eabd4c5a3c8a392cd7b48f5ec2d7feeadeb3",
+  "prompts": {},
+  "sessions": {
+    "s_f7899bef8ab5c8": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d5556ba6effea9XQu36Jkh7AOV",
+        "model": "DeepSeek-V4.1-Flash"
+      },
+      "human_author": "xuchengpeng <chuckxcp@qq.com>"
+    }
+  }
+}
